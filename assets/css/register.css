@@ -1,11 +1,22 @@
+:root {
+    --primary-rose: #E5839C; /* Rosa Principal */
+    --dark: #373543; /* Gris Oscuro Profundo */
+    --muted: #8F8C9B; /* Gris Rosado Suave */
+    --light-bg: #F9FAFB; /* Fondo muy claro, casi blanco */
+}
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
 body {
   margin: 0;
   height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #f3f3f3;
-  font-family: Arial, sans-serif;
+  background: var(--light-bg); /* Fondo claro */
+  font-family: 'Open Sans', sans-serif;
 }
 
 .card {
@@ -19,8 +30,10 @@ body {
   box-shadow: 0 6px 20px rgba(0,0,0,0.1);
 }
 
+/* PANEL DE IMAGEN */
 .panel-image {
-  background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80');
+  /* Fondo del panel en color oscuro o gradiente sutil para el branding */
+  background-image: linear-gradient(135deg, var(--dark) 0%, #7d4469 100%);
   background-size: cover;
   background-position: center;
   display: flex;
@@ -31,43 +44,94 @@ body {
   padding: 20px;
 }
 
+/* PANEL DE FORMULARIO */
 .panel-form {
   padding: 40px;
   display: flex;
   justify-content: center;
   align-items: center;
   overflow-y: auto;
-
 }
 
 form {
   width: 100%;
-  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+form h2 {
+    color: var(--dark);
+    margin-top: 0;
 }
 
 .field {
-  margin-bottom: 15px;
   display: flex;
   flex-direction: column;
 }
 
-input {
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
+label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 5px;
 }
 
-.btn {
-  width: 100%;
-  padding: 12px;
-  border: none;
+input {
+  padding: 11px;
+  border: 1px solid #ccc;
   border-radius: 8px;
-  background: #4f46e5;
-  color: white;
-  font-size: 16px;
-  cursor: pointer;
+  font-size: 15px;
+}
+
+input:focus {
+    border-color: var(--primary-rose);
+    outline: none;
+    box-shadow: 0 0 0 3px #F8E8EB;
+}
+
+/* BOTÓN DE REGISTRO */
+.btn {
+    padding: 12px;
+    background: var(--primary-rose); /* Botón en rosa */
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(229, 131, 156, 0.3); /* Sombra suave rosa */
 }
 
 .btn:hover {
-  background: #3b35c4;
+    background: #D96985;
+}
+
+/* PIE DE PÁGINA DEL REGISTRO */
+.secondary {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+}
+.secondary a {
+    color: var(--primary-rose); /* Enlace a login en rosa */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 880px) {
+  .card {
+    height: auto;
+    grid-template-columns: 1fr;
+    max-width: 720px;
+    margin: 20px;
+  }
+  .panel-image {
+    height: 180px;
+  }
+  .panel-form {
+    padding: 30px;
+  }
 }

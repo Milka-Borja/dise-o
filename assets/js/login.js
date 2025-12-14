@@ -7,27 +7,26 @@ document.getElementById("loginForm").addEventListener("submit", function (e) {
     // Leer usuarios guardados
     const users = JSON.parse(localStorage.getItem("users")) || [];
     
-    // Buscar usuario con correo o username
+    // Buscar usuario
     const userFound = users.find(
         u => (u.email === email || u.username === email) && u.password === password
     );
-    
-    console.log("Usuarios registrados:", users);
-    console.log("Usuario ingresado:", email, password);
     
     if (!userFound) {
         alert("Usuario o contraseña incorrectos");
         return;
     }
     
-    // Guardar usuario actual
+    // Guardar sesión
     localStorage.setItem("currentUser", JSON.stringify(userFound));
     
-    // ... (El código de redirección a la página principal probablemente continuaría aquí)
-    alert("login exitoso");
-    windows.location.href="dashboard.html";
+    alert("Login exitoso");
+    
+    // ¡CORRECCIÓN FINAL! Usamos 'window' (sin 's') y redirigimos a 'index.html'
+    window.location.href = "index.html"; 
 });
-// Mostrar/ocultar contraseña
+
+// Funcionalidad de Mostrar/Ocultar Contraseña
 document.getElementById("togglePass").addEventListener("click", function () {
     const passwordInput = document.getElementById("password");
     if (passwordInput.type === "password") {

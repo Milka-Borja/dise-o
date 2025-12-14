@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <div class="container">
+        <div data-include="components/sidebar.html"></div>
+        <main class="main">
+            <div data-include="components/header.html"></div>
+            <section class="cards">
+                <div class="card">
+                    <h3>Proyectos</h3>
+                    <p id="proyectosCount">0 registrados</p>
+                </div>
+                <div class="card">
+                    <h3>Usuarios</h3>
+                    <p>4 registrados</p>
+                </div>
+                <div class="card">
+                    <h3>Visitas</h3>
+                    <p>325 hoy</p>
+                </div>
+            </section>
+
+            <section class="tabla-section">
+                <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                    <h2>Ultimos proyectos</h2>
+                    <a href="create_project.html" class="btn-nuevo">Crear nuevo</a>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Título</th>
+                            <th>Descripción</th>
+                            <th>Imagen</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </section>
+
+            <div data-include="components/footer.html"></div>
+        </main>
+    </div>
+</body>
+
+</html>

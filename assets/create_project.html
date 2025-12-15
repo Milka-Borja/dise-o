@@ -7,15 +7,12 @@
     <title>Crear Proyecto</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcdSGmGIHXsSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
-    <link rel="stylesheet" href="assets/css/dashboard.css">
-    <link rel="stylesheet" href="assets/css/create_project.css">
-
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/create_project.css">
 </head>
 
 <body>
-    <div class="container">
-
-        <aside class="sidebar">
+    <div class="container"> <aside class="sidebar">
             <h2 class="logo">Mi Panel</h2>
             <nav>
                 <a href="dashboard.html">Dashboard</a>
@@ -27,47 +24,41 @@
         </aside>
 
         <header>
-        </header>
-        <div data-include="components/sidebar.html"></div>
-        <main class="main">
+            </header>
 
-            <div class="card form-card"></div>
+        <main class="main">
             <form action="" id="formProyecto">
                 <div class="form-group field">
                     <label for="titulo">Título del Proyecto</Label>
-                    <input type="text" name="id=titulo" class="form-control" placeholder="ElectroStation"
-                        aria-describedby="helpId">
-                    <small id="helpId" class="text-muted">Help text</small>
+                    <input type="text" name="titulo" id="titulo" class="form-control" placeholder="ElectroStation"
+                        aria-describedby="tituloHelp">
+                    <small id="tituloHelp" class="text-muted">Help text</small>
                 </div>
+
                 <div class="form-group field">
                     <label for="descripcion">Descripción</label>
-                    <textarea class="form-control" name="" id="descripcion" rows="3" required></textarea>
+                    <textarea class="form-control" name="descripcion" id="descripcion" rows="3" required></textarea>
                 </div>
-                <div class="form-group field">
-                    <label for="titulo">Imagen</label>
-                    <input type="file" name="" id="titulo" class="form-control" placeholder="ElectroStation"
-                        aria-describedby="helpId" required>
-                    <small id="helpId" class="text-muted">Help text</small>
-                </div>
+
                 <div class="mb-3">
-                    <label for="" class="form-label">Choose file</label>
-                    <input type="file" class="form-control" name="" id="imagen" aria-describedby="fileHelpId" />
-                    <div id="fileHelpId" class="form-text">Help text</div>
+                    <label for="imagen" class="form-label">Imagen</label>
+                    <input type="file" class="form-control" name="imagen" id="imagen" aria-describedby="imagenHelp" required/>
+                    <div id="imagenHelp" class="form-text">Help text</div>
                 </div>
+
                 <button type="submit" class="btn btn-primary">Guardar Proyecto</button>
-
             </form>
-    </div>
-    </main>
-    <footer>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VMDs3444I7sMYf4HNIPjvJ/ZJGyl5FVRkx/VR+VC4JqKC+HVQc2pM8DQa9N" crossorigin="anonymous">
-        </script>
-    <script src="js/include.js"></script>
+        </main>
+        
+        <footer>
+            </footer>
 
+    </div> <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VMDs3444I7sMYf4HNIPjvJ/ZJGyl5FVRkx/VR+VC4JqKC+HVQc2pM8DQa9N" crossorigin="anonymous">
+    </script>
+    <script src="js/include.js"></script>
     <script src="js/dashboard.js"></script>
-    </div>
+    <script src="js/create_project.js"></script>
 </body>
 
 </html>
